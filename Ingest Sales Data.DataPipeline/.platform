@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
-    "type": "Dataflow",
-    "displayName": "Dataflow1"
+    "type": "DataPipeline",
+    "displayName": "Ingest Sales Data"
   },
   "config": {
     "version": "2.0",
-    "logicalId": "4b7ed627-32a9-8a4c-43b2-2117f0527849"
+    "logicalId": "57a08453-aeae-ba9e-41d8-3b21a36ca932"
   }
 }

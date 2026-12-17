@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
-    "type": "DataPipeline",
-    "displayName": "Pipeline_1"
+    "type": "Notebook",
+    "displayName": "Load Sales"
   },
   "config": {
     "version": "2.0",
-    "logicalId": "88bfa55e-fea5-bc9f-4344-417bd2b07733"
+    "logicalId": "167a8314-923c-a065-4aa7-2f83a6036967"
   }
 }

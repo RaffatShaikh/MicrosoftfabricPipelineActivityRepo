@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
     "type": "Lakehouse",
-    "displayName": "MyFirstLakehouse"
+    "displayName": "pipelineactivitylakehouse"
   },
   "config": {
     "version": "2.0",
-    "logicalId": "22b7d34b-cf2f-afaa-451c-e282a729ad9d"
+    "logicalId": "260eb770-bf09-9572-43df-6016d451c15b"
   }
 }
