@@ -1,2 +1,2 @@
-# MicrosoftFabricPracticeRepo
-Learning Fabric
+# MicrosoftFabricPipelinePracticerepo
+Learning about pipeline in Fabric
